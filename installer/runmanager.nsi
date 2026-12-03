@@ -5,7 +5,7 @@ SetCompressor /SOLID lzma
 
 !define APP      "Run Manager"
 !ifndef VERSION
-  !define VERSION "1.0.0"  ; the GitHub workflow passes /DVERSION=x.y.z
+  !define VERSION "1.0.1"  ; the GitHub workflow passes /DVERSION=x.y.z
 !endif
 !define EXE      "RunManager.exe"
 !define SRC      "..\dist\app"

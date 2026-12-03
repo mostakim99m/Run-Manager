@@ -2,21 +2,27 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <!-- .NET Framework 4.8 is built into Windows 10/11: small exe, nothing to install -->
+    <TargetFramework>net48</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <LangVersion>10</LangVersion>
     <AssemblyName>RunManager</AssemblyName>
     <RootNamespace>RunManager</RootNamespace>
+    <ApplicationManifest>..\Shared\app.manifest</ApplicationManifest>
     <ApplicationIcon>..\assets\runmanager.ico</ApplicationIcon>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Product>Run Manager</Product>
     <Company>Mostakim Alam</Company>
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
-    <!-- COM late binding (Task Scheduler, WScript.Shell) must not be trimmed away -->
-    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
 
   <ItemGroup>
     <Compile Include="..\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
