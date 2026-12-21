@@ -145,11 +145,13 @@ jobs:
           name: Run Manager ${{ steps.ver.outputs.version }}
           overwrite_files: true
           body: |
-            **RunManager-Setup-${{ steps.ver.outputs.version }}.exe** - installer (no admin rights needed).
-            **RunManager-Portable-${{ steps.ver.outputs.version }}.zip** - unzip anywhere and run `RunManager\RunManager.exe`.
+            Every program that starts with Windows, in one list — from the registry, the Startup folders and Task Scheduler.
 
-            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in - nothing else to install.
-            Windows SmartScreen may warn because the app is not code-signed: *More info > Run anyway*.
+            - **RunManager-Setup-${{ steps.ver.outputs.version }}.exe** — installer (no admin rights needed).
+            - **RunManager-Portable-${{ steps.ver.outputs.version }}.zip** — unzip anywhere and run `RunManager\RunManager.exe`.
+
+            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in — nothing else to install.
+            Windows SmartScreen may warn because the app is not code-signed: *More info › Run anyway*.
           files: |
             dist/RunManager-Setup-*.exe
             dist/RunManager-Portable-*.zip
