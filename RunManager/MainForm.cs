@@ -69,7 +69,7 @@ namespace RunManager
 
     sealed class MainForm : DarkForm
     {
-        public const string Version = "1.0";
+        public const string Version = "1.1";
 
         enum Tab { All, Registry, Folder, Task }
 

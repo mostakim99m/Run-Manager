@@ -13,7 +13,7 @@
     <RootNamespace>RunManager</RootNamespace>
     <ApplicationManifest>..\Shared\app.manifest</ApplicationManifest>
     <ApplicationIcon>..\assets\runmanager.ico</ApplicationIcon>
-    <Version>1.0.1</Version>
+    <Version>1.1</Version>
     <Product>Run Manager</Product>
     <Company>Mostakim Alam</Company>
     <PlatformTarget>x64</PlatformTarget>

@@ -5,7 +5,7 @@ SetCompressor /SOLID lzma
 
 !define APP      "Run Manager"
 !ifndef VERSION
-  !define VERSION "1.0.1"  ; the GitHub workflow passes /DVERSION=x.y.z
+  !define VERSION "1.1"  ; the GitHub workflow passes /DVERSION=x.y.z
 !endif
 !define EXE      "RunManager.exe"
 !define SRC      "..\dist\app"
@@ -18,7 +18,10 @@ InstallDirRegKey HKCU "${UNKEY}" "InstallLocation"
 RequestExecutionLevel user
 BrandingText "${APP} ${VERSION}"
 
-VIProductVersion "${VERSION}.0"
+!ifndef VIVERSION
+  !define VIVERSION "${VERSION}.0.0"  ; four parts, as Windows wants them (the workflow passes it)
+!endif
+VIProductVersion "${VIVERSION}"
 VIAddVersionKey "ProductName" "${APP}"
 VIAddVersionKey "FileDescription" "${APP} Setup"
 VIAddVersionKey "FileVersion" "${VERSION}"
